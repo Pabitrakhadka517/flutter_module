@@ -132,7 +132,10 @@ class DashboardScreen extends StatelessWidget {
                         subtitle: 'Explore stack layout examples',
                         icon: Icons.layers_rounded,
                         gradient: LinearGradient(
-                          colors: [Colors.pink.shade400, Colors.pink.shade600],
+                          colors: [
+                            Colors.redAccent.shade400,
+                            Colors.redAccent.shade700,
+                          ],
                         ),
                         onTap: () {
                           Navigator.push(

@@ -29,8 +29,14 @@ class _BottomnavScreenState extends State<BottomnavScreen> {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: lstBottomScreen[_selectedIndex],
+
       bottomNavigationBar: BottomNavigationBar(
         type: BottomNavigationBarType.fixed,
+
+        backgroundColor: Colors.amber,
+        selectedItemColor: Colors.white,
+        unselectedItemColor: Colors.black54,
+
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
           BottomNavigationBarItem(
